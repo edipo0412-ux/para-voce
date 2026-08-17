@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para você ❤️</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            background: linear-gradient(
+                135deg,
+                #080812,
+                #171020
+            );
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, sans-serif;
+            color: white;
+            text-align: center;
+        }
+
+        .container {
+            padding: 40px;
+        }
+
+        h1 {
+            font-size: 48px;
+            margin-bottom: 15px;
+            background: linear-gradient(
+                90deg,
+                #ff6ec4,
+                #9b7bff
+            );
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        p {
+            font-size: 20px;
+            color: #cccccc;
+            margin-bottom: 40px;
+        }
+
+        button {
+            padding: 16px 35px;
+            border: none;
+            border-radius: 50px;
+            font-size: 20px;
+            font-weight: bold;
+            color: white;
+            background: linear-gradient(
+                90deg,
+                #ff4fb3,
+                #8b5cf6
+            );
+            cursor: pointer;
+            box-shadow: 0 0 20px rgba(255, 80, 190, 0.5);
+            transition: 0.3s;
+        }
+
+        button:hover {
+            transform: scale(1.08);
+            box-shadow: 0 0 35px rgba(255, 80, 190, 0.8);
+        }
+
+        .foto-container {
+            display: none;
+            flex-direction: column;
+            align-items: center;
+            animation: aparecer 1.5s ease;
+        }
+
+        .foto-container img {
+            width: 90%;
+            max-width: 700px;
+            border-radius: 20px;
+            box-shadow: 0 0 30px rgba(255, 80, 190, 0.6);
+        }
+
+        .legenda {
+            margin-top: 25px;
+            font-size: 25px;
+            font-weight: bold;
+            background: linear-gradient(
+                90deg,
+                #ff6ec4,
+                #9b7bff
+            );
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        @keyframes aparecer {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container" id="inicio">
+        <h1>Oi, meu amor ❤️</h1>
+        <p>Eu fiz uma coisinha especialmente para você.</p>
+        <button onclick="mostrarFoto()">Clique aqui</button>
+    </div>
+
+    <div class="foto-container" id="fotoContainer">
+        <img src="foto.jpg.png" alt="Nós dois">
+        <div class="legenda">
+            to emocionado por vc
+        </div>
+    </div>
+
+    <script>
+        function mostrarFoto() {
+            document.getElementById("inicio").style.display = "none";
+            document.getElementById("fotoContainer").style.display = "flex";
+        }
+    </script>
+
+</body>
+
+</html>
